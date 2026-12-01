@@ -14,7 +14,9 @@
 
 앱은 배너 광고를 표시하기 위해 Google AdMob을 사용합니다. Google 광고 SDK는 광고 제공, 광고 성과 측정, 부정 이용 방지 등을 위해 IP 주소, 앱 실행이나 탭 등의 상호작용 정보, 오류 및 성능 진단 정보, 광고 ID와 앱 세트 ID 등 기기·계정 관련 식별자를 수집하고 Google에 전송할 수 있습니다.
 
-IP 주소는 대략적인 지역을 추정하는 데 사용될 수 있습니다. 이용자가 앱에 위치 권한을 허용한 경우, 광고 SDK는 기기의 대략적인 위치를 광고 요청에 포함할 수 있습니다. 광고 SDK가 수집한 데이터는 전송 중 암호화됩니다. Google이 처리하는 광고 데이터의 이용 및 보관에 관한 사항은 Google의 안내에서 확인할 수 있습니다. [Google 광고 서비스의 정보 이용 안내](https://policies.google.com/technologies/partner-sites?hl=ko) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
+IP 주소는 대략적인 지역을 추정하는 데 사용될 수 있습니다. 이용자가 앱에 위치 권한을 허용한 경우, 광고 SDK는 기기의 대략적인 위치를 광고 요청에 포함할 수 있습니다. 광고 SDK가 수집한 데이터는 전송 중 암호화됩니다. Google이 처리하는 광고 데이터의 이용 및 보관에 관한 사항은 Google의 안내에서 확인할 수 있습니다. 
+[Google 광고 서비스의 정보 이용 안내] https://policies.google.com/technologies/partner-sites?hl=ko · 
+[Google 개인정보처리방침] https://policies.google.com/privacy?hl=ko
 
 Google 광고 동의 설정을 변경할 수 있는 이용자에게는 앱의 Info에 ‘광고 개인정보 설정’ 항목이 표시됩니다. 이 항목에서 이전에 선택한 설정을 변경할 수 있습니다.
 
@@ -26,7 +28,8 @@ Google 광고 동의 설정을 변경할 수 있는 이용자에게는 앱의 In
 
 ## 4. 방침 웹페이지 접속 기록
 
-운영자는 방침 페이지에 별도의 방문 분석 도구를 사용하지 않습니다. 페이지를 호스팅하는 GitHub Pages는 보안 목적으로 방문자의 IP 주소를 기록하고 저장합니다. [GitHub Pages의 데이터 수집 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+운영자는 방침 페이지에 별도의 방문 분석 도구를 사용하지 않습니다. 페이지를 호스팅하는 GitHub Pages는 보안 목적으로 방문자의 IP 주소를 기록하고 저장합니다. 
+[GitHub Pages의 데이터 수집 안내] https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection
 
 ## 5. 이용자의 권리와 문의처
 
